@@ -9,6 +9,9 @@ namespace VocalPlayer;
 
 public partial class App : Application
 {
+	/// <summary>Lets the installer and uninstaller notice that the player is running.</summary>
+	private readonly Mutex _running = new(false, "VocalPlayer");
+
 	/// <summary>Usage: VocalPlayer.exe [movie [subtitles]]</summary>
 	protected override void OnStartup(StartupEventArgs e)
 	{

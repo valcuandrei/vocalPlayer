@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-	Installs the offline neural speech runtime and the Romanian voice for development.
+	Downloads the offline neural speech runtime and the Romanian voice, for development and for packaging.
 .DESCRIPTION
 	Downloads pinned, SHA-256 verified files into %LOCALAPPDATA%\VocalPlayer\tts (about 250 MB unpacked).
 	Vocal Player itself never needs the network. Licenses are listed in .docs/ARCHITECTURE.md.
@@ -23,6 +23,9 @@ $files = @(
 	@{ Url = "$voice/ro_RO-mihai-medium.onnx"; To = 'voices\ro_RO-mihai-medium'; Sha = 'ac9e1be65c059279c53500f11e8c276657c7e48a2d33b733add35dbe75748e29' }
 	@{ Url = "$voice/ro_RO-mihai-medium.onnx.json"; To = 'voices\ro_RO-mihai-medium'; Sha = '676076b40563fd494fca394265b0a90f9a984f2949b89ed3c83447917b3e8f3a' }
 	@{ Url = "$voice/MODEL_CARD"; To = 'voices\ro_RO-mihai-medium'; Sha = '40fc63296c26be3d826390102a39e6e90b299b6431210c33a368338a3f9f2a8b' }
+	# onnxruntime needs these two, and Windows itself does not include them.
+	@{ Url = "$pypi/57/99/0571bb13baed5596b7b941254a51ed1bb70fa81e6f8d2bac25b104a84aa3/msvc_runtime-14.51.36231-cp314-cp314-win_amd64.whl"; To = 'python'; Sha = '55a017355394fa78f87dbab6967cf2131398671ca0a77f8c97dadfc6c6f3de38'
+		Only = 'msvc_runtime-14.51.36231.data\data\msvcp140.dll', 'msvc_runtime-14.51.36231.data\data\msvcp140_1.dll' }
 )
 
 if (Test-Path (Join-Path $Destination 'python')) {
@@ -47,7 +50,12 @@ try {
 		if ($name -match '\.(zip|whl)$') {
 			$zip = [IO.Path]::ChangeExtension($download, '.zip')
 			if ($zip -ne $download) { Move-Item $download $zip }
-			Expand-Archive $zip $target -Force
+			if ($file.Only) {
+				$unpacked = Join-Path $downloads 'unpacked'
+				Expand-Archive $zip $unpacked -Force
+				$file.Only | ForEach-Object { Move-Item (Join-Path $unpacked $_) $target }
+			}
+			else { Expand-Archive $zip $target -Force }
 		}
 		else { Move-Item $download $target }
 	}

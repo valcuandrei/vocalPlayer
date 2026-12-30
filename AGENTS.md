@@ -22,6 +22,7 @@ Read `.docs/DECISIONS.md` (agreed requirements) and `.docs/PROGRESS.md` (current
 dotnet build
 dotnet test
 dotnet run --project src\VocalPlayer
+scripts\package.ps1   # tests, then dist\
 ```
 
 `dotnet test` includes real LibVLC decoding (about 20 seconds). Speech tests skip when their voice is not installed;

@@ -19,7 +19,7 @@ ducking with fallback, basic adaptive synchronization.
 9. Switch the Windows output device, or unplug headphones, during playback. Sound continues on the new device.
 10. Temporarily rename `%LOCALAPPDATA%\VocalPlayer\tts`. Narration uses the Windows voice.
 
-## M2 Complete V1
+## M2 Complete V1 (accepted)
 
 The remaining requirements D002 to D008: final accessible interface, all subtitle formats and tracks, all
 synchronization modes, speed and offsets, voice packs, settings, history, disk cache.
@@ -37,6 +37,9 @@ synchronization modes, speed and offsets, voice packs, settings, history, disk c
 9. Use the player in Romanian. Every text sounds natural, and nothing is left in English.
 
 ## M3 Distribution
+
+**First step, private preview:** an installer and a portable version for one person, built by `scripts\package.ps1`.
+**Second step, public release:** the license review, a digital signature and the obligations listed in `PROGRESS.md`.
 
 Self-contained build with native dependencies and Inno Setup installer, verified licenses and third-party notices.
 

@@ -34,6 +34,18 @@ public sealed class SettingsAndHistoryTests : IDisposable
 	}
 
 	[Fact]
+	public void The_portable_version_keeps_its_data_beside_it()
+	{
+		var redirected = _folder.File("elsewhere");
+		_folder.File(@"installed\language.txt", "ro\r\n");
+		_folder.File(@"portable\portable.txt", "");
+		var portable = AppPaths.For(_folder.File("portable"), null);
+		Assert.Equal((_folder.File(@"portable\Data"), null), (portable.Root, portable.InstallerLanguage));
+		var installed = AppPaths.For(_folder.File("installed"), redirected);
+		Assert.Equal((redirected, "ro"), (installed.Root, installed.InstallerLanguage));
+	}
+
+	[Fact]
 	public void New_movies_inherit_taste_but_not_timing_or_tracks()
 	{
 		var next = new MoviePreferences { Voice = "v", MovieVolume = 50, SubtitleOffset = 300, AudioOffset = 20, AudioTrack = 2, Subtitles = "x", PlaybackSpeed = 120 }.ForNewMovie();

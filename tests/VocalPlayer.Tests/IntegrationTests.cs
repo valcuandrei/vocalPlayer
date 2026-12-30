@@ -124,6 +124,7 @@ public sealed class PlaybackTests : PlaybackTestBase
 		_player.Play();
 		Assert.InRange(await Onset(), 3.9, 4.1);
 
+		await Listen(0.8); // until the tone is over, because sound already on its way is still heard for a moment after a seek
 		_player.Seek(TimeSpan.FromSeconds(3));
 		Assert.InRange(await Onset(), 3.9, 4.1);
 	}

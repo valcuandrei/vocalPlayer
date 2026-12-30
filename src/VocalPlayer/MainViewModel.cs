@@ -47,7 +47,7 @@ public sealed partial class MainViewModel : INotifyPropertyChanged, IDisposable
 	{
 		_paths = paths;
 		_settings = AppSettings.Load(paths.Settings);
-		Localizer.Use(_settings.Language);
+		Localizer.Use(_settings.Language ?? paths.InstallerLanguage);
 		_history = new MovieHistory(paths.History);
 		_cache = new SpeechCache(paths.SpeechCache, CacheLimitBytes);
 		_voices = new Voices(paths, _cache);

@@ -107,8 +107,8 @@ public sealed class PiperEngine : ITtsEngine
 		if (!IsInstalled) throw new UserException("ErrorPiperMissing");
 		var info = new ProcessStartInfo(_python)
 		{
-			ArgumentList = { Path.Combine(AppContext.BaseDirectory, "Speech", "piper_worker.py"), _model },
-			CreateNoWindow = true,
+			ArgumentList = { "-B", Path.Combine(AppContext.BaseDirectory, "Speech", "piper_worker.py"), _model },
+			CreateNoWindow = true, // -B above: Python must not write its cache into the application folder
 			UseShellExecute = false,
 			RedirectStandardInput = true,
 			RedirectStandardOutput = true,

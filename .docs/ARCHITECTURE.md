@@ -102,7 +102,8 @@ Windows binaries of it. Building it could shrink the download and is worth recon
 
 ## Stored data
 
-Everything is in `%LOCALAPPDATA%\VocalPlayer`, or the folder in `VOCALPLAYER_DATA`, which tests use.
+Everything is in `%LOCALAPPDATA%\VocalPlayer`. The portable version, recognized by `portable.txt` beside the program, uses
+its own `Data` folder instead. `VOCALPLAYER_DATA` overrides both, for tests.
 
 | Path | Content |
 |---|---|
@@ -134,6 +135,24 @@ All texts are in `Localization/Strings.resx` (English) and `Strings.ro.resx`. XA
 - `MessageWindow` replaces the Windows message box, whose buttons follow the language of Windows and not ours.
 - Numbers and dates follow the Windows regional settings.
 
+## Packaging
+
+`scripts\package.ps1` runs the tests, publishes once, and makes both packages from the same files:
+
+- `dist\VocalPlayer-Setup-win-x64.exe`, from `installer\VocalPlayer.iss`. Installs for the current user.
+- `dist\VocalPlayer-Portable-win-x64.zip`, the same files with `portable.txt`.
+
+Points that are easy to miss:
+
+- onnxruntime needs `msvcp140.dll` and `msvcp140_1.dll`, which Windows does not include. Without them the player would
+  quietly use a Windows voice. They are placed beside `python.exe`.
+- The speech engine comes from pinned downloads in `artifacts\`, never from the developer's own installation.
+- LibVLC's `plugins.dat` is generated while packaging. If file times change, for example in another time zone, LibVLC
+  ignores it and starts about a second slower.
+- Python code is compiled in advance, because the player does not write into its own folder.
+- The installer leaves its language in `language.txt`. It counts until the user chooses another one in the settings.
+- The player holds a mutex so that the installer notices that it is running.
+
 ## Dependencies and licenses
 
 This is an engineering review, not legal advice.
@@ -150,6 +169,7 @@ This is an engineering review, not legal advice.
 | onnxruntime | 1.32.0 | MIT | |
 | numpy | 2.6.0 | BSD-3-Clause and others | |
 | pathvalidate | 3.3.1 | MIT | |
+| Visual C++ runtime | 14.51 | Microsoft redistributable | From the msvc-runtime package, signature checked |
 | Voice `ro_RO-mihai-medium` | piper-voices `b35e8d70` | CC0 dataset, CC0 base | See below |
 | xunit.v3 | 4.0.4 | Apache-2.0 | Tests only |
 

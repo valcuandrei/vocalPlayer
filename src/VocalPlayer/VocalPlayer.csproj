@@ -3,6 +3,11 @@
 		<OutputType>WinExe</OutputType>
 		<UseWPF>true</UseWPF>
 		<NeutralLanguage>en</NeutralLanguage>
+		<Version>0.1.0-preview.1</Version>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+		<Product>Vocal Player</Product>
+		<!-- Only these languages of the libraries are published. -->
+		<SatelliteResourceLanguages>en;ro</SatelliteResourceLanguages>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<ApplicationManifest>app.manifest</ApplicationManifest>
 		<VlcWindowsX64Enabled>true</VlcWindowsX64Enabled>
