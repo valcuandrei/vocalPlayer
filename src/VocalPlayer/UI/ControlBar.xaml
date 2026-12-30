@@ -1,0 +1,41 @@
+<UserControl x:Class="VocalPlayer.UI.ControlBar"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:loc="clr-namespace:VocalPlayer.Localization"
+	Background="{DynamicResource AppBackground}">
+	<UserControl.Resources>
+		<BooleanToVisibilityConverter x:Key="Visible" />
+	</UserControl.Resources>
+	<!-- Scrolls when large controls do not fit on a small screen, so that everything can still be reached. -->
+	<ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+		<StackPanel Margin="16,8,16,12">
+			<DockPanel>
+				<TextBlock DockPanel.Dock="Right" Text="{Binding TimeText}" Style="{DynamicResource Text}" FontSize="18" Margin="16,0,0,0" />
+				<Slider x:Name="Position" AutomationProperties.Name="{loc:Loc Position}" AutomationProperties.HelpText="{Binding TimeText}" MinHeight="40" VerticalAlignment="Center"
+					Maximum="{Binding DurationSeconds}" SmallChange="10" LargeChange="60" IsMoveToPointEnabled="True" IsEnabled="{Binding HasMovie}" Focusable="True" />
+			</DockPanel>
+			<WrapPanel>
+				<Button Style="{DynamicResource PlayerButton}" Tag="&#xE8E5;" Content="{loc:Loc Open}" AutomationProperties.Name="{loc:Loc OpenMovie}" Command="{Binding OpenMovieCommand}" />
+				<Button Style="{DynamicResource PlayerButton}" Tag="&#xEB9E;" Content="{loc:Loc Back}" AutomationProperties.Name="{loc:Loc BackName}" Command="{Binding BackCommand}" />
+				<Button x:Name="PlayPause" Style="{DynamicResource PlayerButton}" MinWidth="110" Tag="{Binding PlayPauseSymbol}" Content="{Binding PlayPauseText}"
+					AutomationProperties.Name="{Binding PlayPauseText}" Command="{Binding PlayPauseCommand}"
+					Background="{DynamicResource AppAccent}" Foreground="{DynamicResource AppAccentText}" />
+				<Button Style="{DynamicResource PlayerButton}" Tag="&#xEB9D;" Content="{loc:Loc Forward}" AutomationProperties.Name="{loc:Loc ForwardName}" Command="{Binding ForwardCommand}" />
+				<Button Style="{DynamicResource PlayerButton}" MinWidth="116" Tag="&#xE720;" Content="{Binding NarrationText}" AutomationProperties.Name="{Binding NarrationText}" Command="{Binding ToggleNarrationCommand}" />
+				<StackPanel Width="170" Margin="8,4,12,4" VerticalAlignment="Center">
+					<TextBlock Style="{DynamicResource Text}" FontSize="14" Text="{Binding MovieVolumeText}" />
+					<Slider x:Name="MovieVolume" AutomationProperties.Name="{loc:Loc MovieVolume}" MinHeight="36" Maximum="100" SmallChange="5" LargeChange="10" IsMoveToPointEnabled="True" Value="{Binding MovieVolume}" />
+				</StackPanel>
+				<StackPanel Width="170" Margin="0,4,12,4" VerticalAlignment="Center">
+					<TextBlock Style="{DynamicResource Text}" FontSize="14" Text="{Binding NarrationVolumeText}" />
+					<Slider x:Name="NarrationVolume" AutomationProperties.Name="{loc:Loc NarrationVolume}" MinHeight="36" Maximum="200" SmallChange="5" LargeChange="10" IsMoveToPointEnabled="True" Value="{Binding NarrationVolume}" />
+				</StackPanel>
+				<Button Style="{DynamicResource PlayerButton}" Tag="&#xE713;" Content="{loc:Loc Settings}" AutomationProperties.Name="{loc:Loc Settings}" Command="{Binding SettingsCommand}" />
+				<Button Style="{DynamicResource PlayerButton}" Tag="&#xE740;" Content="{loc:Loc Fullscreen}" AutomationProperties.Name="{loc:Loc Fullscreen}" Command="{Binding FullscreenCommand}" />
+			</WrapPanel>
+			<TextBlock x:Name="StatusText" Text="{Binding Status}" Style="{DynamicResource Text}" AutomationProperties.LiveSetting="Polite" />
+			<ProgressBar AutomationProperties.Name="{loc:Loc PreparingNarration}" Height="8" Margin="0,8,0,0" Value="{Binding BufferProgress, Mode=OneWay}"
+				Visibility="{Binding IsBuffering, Converter={StaticResource Visible}}" />
+		</StackPanel>
+	</ScrollViewer>
+</UserControl>

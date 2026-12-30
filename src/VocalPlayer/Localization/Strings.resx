@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+
+	<!-- Main window -->
+	<data name="VideoWindow" xml:space="preserve"><value>Vocal Player video</value></data>
+	<data name="Movie" xml:space="preserve"><value>Movie</value></data>
+	<data name="Video" xml:space="preserve"><value>Video</value></data>
+	<data name="StartIntroduction" xml:space="preserve"><value>Plays a movie and reads its subtitles aloud. Open a movie, or drop one here.</value></data>
+	<data name="OpenMovie" xml:space="preserve"><value>Open a movie</value></data>
+	<data name="RecentMovies" xml:space="preserve"><value>Recent movies</value></data>
+	<data name="Settings" xml:space="preserve"><value>Settings</value></data>
+	<data name="SettingsTitle" xml:space="preserve"><value>Settings - Vocal Player</value></data>
+
+	<!-- Playback controls -->
+	<data name="Position" xml:space="preserve"><value>Position</value></data>
+	<data name="Open" xml:space="preserve"><value>Open</value></data>
+	<data name="Back" xml:space="preserve"><value>Back 10 s</value></data>
+	<data name="BackName" xml:space="preserve"><value>Back 10 seconds</value></data>
+	<data name="Forward" xml:space="preserve"><value>Forward 10 s</value></data>
+	<data name="ForwardName" xml:space="preserve"><value>Forward 10 seconds</value></data>
+	<data name="Play" xml:space="preserve"><value>Play</value></data>
+	<data name="Pause" xml:space="preserve"><value>Pause</value></data>
+	<data name="NarrationOn" xml:space="preserve"><value>Narration on</value></data>
+	<data name="NarrationOff" xml:space="preserve"><value>Narration off</value></data>
+	<data name="MovieVolume" xml:space="preserve"><value>Movie volume</value></data>
+	<data name="MovieVolumeValue" xml:space="preserve"><value>Movie volume {0}%</value></data>
+	<data name="NarrationVolume" xml:space="preserve"><value>Narration volume</value></data>
+	<data name="NarrationVolumeValue" xml:space="preserve"><value>Narration volume {0}%</value></data>
+	<data name="Fullscreen" xml:space="preserve"><value>Fullscreen</value></data>
+
+	<!-- Status -->
+	<data name="Playing" xml:space="preserve"><value>Playing</value></data>
+	<data name="Paused" xml:space="preserve"><value>Paused</value></data>
+	<data name="PreparingNarration" xml:space="preserve"><value>Preparing narration</value></data>
+	<data name="WaitingForNarration" xml:space="preserve"><value>Waiting for narration</value></data>
+	<data name="FinishingNarration" xml:space="preserve"><value>Movie paused while narration finishes</value></data>
+	<data name="OpeningMovie" xml:space="preserve"><value>Opening the movie</value></data>
+	<data name="ReadingSubtitles" xml:space="preserve"><value>Reading subtitles</value></data>
+	<data name="SoundDeviceProblem" xml:space="preserve"><value>There is a problem with the sound device. Trying again.</value></data>
+	<data name="MovieFailed" xml:space="preserve"><value>This movie could not be played.</value></data>
+	<data name="OpenMovieFirst" xml:space="preserve"><value>Open a movie first, then its subtitles.</value></data>
+	<data name="NoSubtitlesFound" xml:space="preserve"><value>No subtitles found for this movie. Load a subtitle file in Settings, or press Play to watch without narration.</value></data>
+	<data name="MovieNotOpened" xml:space="preserve"><value>The movie could not be opened: {0}</value></data>
+	<data name="SubtitlesNotReadable" xml:space="preserve"><value>These subtitles are shown but cannot be narrated, because they are images or in an unsupported format.</value></data>
+	<data name="SubtitlesNotLoaded" xml:space="preserve"><value>The subtitles could not be loaded: {0}</value></data>
+	<data name="LanguageMismatch" xml:space="preserve"><value>The subtitles are in {0} but the voice speaks {1}.</value></data>
+	<data name="AnotherLanguage" xml:space="preserve"><value>another language</value></data>
+	<data name="NoVoiceInstalled" xml:space="preserve"><value>No voice is installed. Download one in Settings, under Voices.</value></data>
+	<data name="VoiceNotPlayed" xml:space="preserve"><value>The voice could not be played: {0}</value></data>
+	<data name="NotSaved" xml:space="preserve"><value>Your history or settings could not be saved: {0}</value></data>
+	<data name="SubtitlesShown" xml:space="preserve"><value>Subtitles shown</value></data>
+	<data name="SubtitlesHidden" xml:space="preserve"><value>Subtitles hidden</value></data>
+	<data name="SubtitleTimingValue" xml:space="preserve"><value>Subtitle timing {0} s</value></data>
+	<data name="SoundTimingValue" xml:space="preserve"><value>Sound timing {0} s</value></data>
+	<data name="MovieSpeedValue" xml:space="preserve"><value>Movie speed {0}%</value></data>
+	<data name="SoundTrackValue" xml:space="preserve"><value>Sound: {0}</value></data>
+
+	<!-- Technical details -->
+	<data name="DetailVoice" xml:space="preserve"><value>Voice in use: {0}</value></data>
+	<data name="DetailNoVoice" xml:space="preserve"><value>none</value></data>
+	<data name="DetailChannels" xml:space="preserve"><value>Movie sound: {0} channels, {1} played</value></data>
+	<data name="DetailDucking" xml:space="preserve"><value>Lowering the movie: {0}</value></data>
+	<data name="DetailReadyUntil" xml:space="preserve"><value>Narration ready until {0}</value></data>
+	<data name="DetailReadyToEnd" xml:space="preserve"><value>Narration ready to the end</value></data>
+	<data name="DetailNeuralFailed" xml:space="preserve"><value>Neural voice unavailable: {0}</value></data>
+	<data name="DetailNarrationError" xml:space="preserve"><value>Narration error: {0}</value></data>
+	<data name="DetailSoundError" xml:space="preserve"><value>Sound device error: {0}</value></data>
+
+	<!-- File dialogs -->
+	<data name="LoadSubtitles" xml:space="preserve"><value>Load subtitles</value></data>
+	<data name="FilterMovies" xml:space="preserve"><value>Movies</value></data>
+	<data name="FilterSubtitles" xml:space="preserve"><value>Subtitles</value></data>
+	<data name="FilterAllFiles" xml:space="preserve"><value>All files</value></data>
+
+	<!-- Settings: this movie -->
+	<data name="TabMovie" xml:space="preserve"><value>This movie</value></data>
+	<data name="SoundTrack" xml:space="preserve"><value>Sound track</value></data>
+	<data name="Subtitles" xml:space="preserve"><value>Subtitles</value></data>
+	<data name="LoadSubtitleFile" xml:space="preserve"><value>Load a subtitle file</value></data>
+	<data name="Encoding" xml:space="preserve"><value>Text encoding, if letters look wrong</value></data>
+	<data name="EncodingName" xml:space="preserve"><value>Text encoding of subtitle files</value></data>
+	<data name="Timing" xml:space="preserve"><value>Timing</value></data>
+	<data name="SubtitleOffset" xml:space="preserve"><value>Subtitles and narration (plus is later)</value></data>
+	<data name="AudioOffset" xml:space="preserve"><value>Movie sound (plus is later)</value></data>
+	<data name="MovieSpeed" xml:space="preserve"><value>Movie speed</value></data>
+	<data name="Seconds" xml:space="preserve"><value>seconds</value></data>
+	<data name="Points" xml:space="preserve"><value>points</value></data>
+	<data name="NumberLess" xml:space="preserve"><value>{0}: less</value></data>
+	<data name="NumberMore" xml:space="preserve"><value>{0}: more</value></data>
+	<data name="Cut" xml:space="preserve"><value>Cut</value></data>
+	<data name="Copy" xml:space="preserve"><value>Copy</value></data>
+	<data name="Paste" xml:space="preserve"><value>Paste</value></data>
+	<data name="TrackNumber" xml:space="preserve"><value>Track {0}</value></data>
+	<data name="ChannelsMono" xml:space="preserve"><value>mono</value></data>
+	<data name="ChannelsStereo" xml:space="preserve"><value>stereo</value></data>
+	<data name="ChannelsOther" xml:space="preserve"><value>{0} channels</value></data>
+	<data name="NoSubtitles" xml:space="preserve"><value>No subtitles</value></data>
+	<data name="TrackInMovie" xml:space="preserve"><value>{0} (in the movie)</value></data>
+	<data name="TrackDisplayOnly" xml:space="preserve"><value>{0} (in the movie, display only)</value></data>
+	<data name="Encoding_auto" xml:space="preserve"><value>Automatic</value></data>
+	<data name="Encoding_utf-8" xml:space="preserve"><value>Unicode (UTF-8)</value></data>
+	<data name="Encoding_windows-1250" xml:space="preserve"><value>Central European, Romanian (1250)</value></data>
+	<data name="Encoding_iso-8859-2" xml:space="preserve"><value>Central European (ISO 8859-2)</value></data>
+	<data name="Encoding_windows-1251" xml:space="preserve"><value>Cyrillic (1251)</value></data>
+	<data name="Encoding_koi8-r" xml:space="preserve"><value>Cyrillic (KOI8-R)</value></data>
+	<data name="Encoding_windows-1252" xml:space="preserve"><value>Western European (1252)</value></data>
+	<data name="Encoding_windows-1253" xml:space="preserve"><value>Greek (1253)</value></data>
+	<data name="Encoding_windows-1254" xml:space="preserve"><value>Turkish (1254)</value></data>
+	<data name="Encoding_windows-1255" xml:space="preserve"><value>Hebrew (1255)</value></data>
+	<data name="Encoding_windows-1256" xml:space="preserve"><value>Arabic (1256)</value></data>
+	<data name="Encoding_windows-1257" xml:space="preserve"><value>Baltic (1257)</value></data>
+	<data name="Encoding_windows-1258" xml:space="preserve"><value>Vietnamese (1258)</value></data>
+
+	<!-- Settings: narration -->
+	<data name="TabNarration" xml:space="preserve"><value>Narration</value></data>
+	<data name="ReadAloud" xml:space="preserve"><value>Read subtitles aloud</value></data>
+	<data name="Voice" xml:space="preserve"><value>Voice</value></data>
+	<data name="ListenToVoice" xml:space="preserve"><value>Listen to this voice</value></data>
+	<data name="SpeakingSpeed" xml:space="preserve"><value>Speaking speed</value></data>
+	<data name="WhenItDoesNotFit" xml:space="preserve"><value>When narration does not fit</value></data>
+	<data name="MaximumSpeed" xml:space="preserve"><value>Fastest comfortable speed</value></data>
+	<data name="PreparingInAdvance" xml:space="preserve"><value>Preparing narration in advance</value></data>
+	<data name="InitialBuffer" xml:space="preserve"><value>Ready before the movie starts</value></data>
+	<data name="Lookahead" xml:space="preserve"><value>Ready ahead while playing</value></data>
+	<data name="Sync_Adaptive" xml:space="preserve"><value>Adaptive (recommended)</value></data>
+	<data name="SyncHint_Adaptive" xml:space="preserve"><value>Speaks a little faster when needed, and pauses the movie only for what still does not fit.</value></data>
+	<data name="Sync_Accelerate" xml:space="preserve"><value>Speak faster</value></data>
+	<data name="SyncHint_Accelerate" xml:space="preserve"><value>Speaks as fast as needed. The movie never pauses.</value></data>
+	<data name="Sync_Continue" xml:space="preserve"><value>Let narration run late</value></data>
+	<data name="SyncHint_Continue" xml:space="preserve"><value>Keeps the normal pace. The movie never pauses, and later narration may start late.</value></data>
+	<data name="Sync_PauseMovie" xml:space="preserve"><value>Pause the movie</value></data>
+	<data name="SyncHint_PauseMovie" xml:space="preserve"><value>Keeps the normal pace. The movie waits until each narration has finished.</value></data>
+
+	<!-- Settings: sound -->
+	<data name="TabSound" xml:space="preserve"><value>Sound</value></data>
+	<data name="LowerMovie" xml:space="preserve"><value>Lower the movie while narration speaks</value></data>
+	<data name="DuckingStrength" xml:space="preserve"><value>How much to lower it</value></data>
+	<data name="RestoreDelay" xml:space="preserve"><value>Wait before raising it again</value></data>
+	<data name="Ducking_Intelligent" xml:space="preserve"><value>Intelligent (recommended)</value></data>
+	<data name="DuckingHint_Intelligent" xml:space="preserve"><value>Lowers mainly the dialogue channel of surround sound. Other movies use conventional.</value></data>
+	<data name="Ducking_Conventional" xml:space="preserve"><value>Conventional</value></data>
+	<data name="DuckingHint_Conventional" xml:space="preserve"><value>Lowers the whole movie while narration speaks.</value></data>
+	<data name="Ducking_Off" xml:space="preserve"><value>Off</value></data>
+	<data name="DuckingHint_Off" xml:space="preserve"><value>The movie keeps its volume.</value></data>
+
+	<!-- Settings: voices -->
+	<data name="TabVoices" xml:space="preserve"><value>Voices</value></data>
+	<data name="VoicesIntroduction" xml:space="preserve"><value>Neural voices are downloaded once and then work offline. This is the only time Vocal Player uses the internet.</value></data>
+	<data name="VoiceLanguage" xml:space="preserve"><value>Voice language</value></data>
+	<data name="Download" xml:space="preserve"><value>Download</value></data>
+	<data name="DownloadVoice" xml:space="preserve"><value>Download {0}</value></data>
+	<data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+	<data name="Remove" xml:space="preserve"><value>Remove</value></data>
+	<data name="RemoveVoice" xml:space="preserve"><value>Remove {0}</value></data>
+	<data name="VoiceInstalled" xml:space="preserve"><value>Installed</value></data>
+	<data name="VoiceDownloading" xml:space="preserve"><value>Downloading</value></data>
+	<data name="VoiceDownloadingPercent" xml:space="preserve"><value>Downloading, {0}%</value></data>
+	<data name="VoiceDownloadStarted" xml:space="preserve"><value>Downloading {0}</value></data>
+	<data name="VoiceReady" xml:space="preserve"><value>{0} is installed. Choose it under Narration.</value></data>
+	<data name="VoiceDownloadCancelled" xml:space="preserve"><value>The download was cancelled.</value></data>
+	<data name="VoiceDownloadFailed" xml:space="preserve"><value>The voice could not be downloaded: {0}</value></data>
+	<data name="VoiceRemoved" xml:space="preserve"><value>{0} was removed.</value></data>
+	<data name="VoiceRemoveFailed" xml:space="preserve"><value>The voice could not be removed: {0}</value></data>
+	<data name="VoiceDetails" xml:space="preserve"><value>{0} MB. License: {1}. Source: {2}</value></data>
+	<data name="LicenseWithBase" xml:space="preserve"><value>{0}, base voice {1}</value></data>
+	<data name="LicensePublicDomain" xml:space="preserve"><value>Public domain</value></data>
+	<data name="VoiceNeural" xml:space="preserve"><value>{0} (neural)</value></data>
+	<data name="Quality_high" xml:space="preserve"><value>high quality</value></data>
+	<data name="Quality_low" xml:space="preserve"><value>low quality</value></data>
+	<data name="Quality_x_low" xml:space="preserve"><value>very low quality</value></data>
+
+	<!-- Settings: interface -->
+	<data name="TabInterface" xml:space="preserve"><value>Interface</value></data>
+	<data name="InterfaceLanguage" xml:space="preserve"><value>Language of the interface</value></data>
+	<data name="InterfaceScale" xml:space="preserve"><value>Size of controls and text</value></data>
+	<data name="ShowSubtitles" xml:space="preserve"><value>Show subtitles on the movie</value></data>
+	<data name="SubtitleSize" xml:space="preserve"><value>Subtitle size</value></data>
+	<data name="ResumePlayback" xml:space="preserve"><value>Continue movies where they were stopped</value></data>
+
+	<!-- Settings: shortcuts -->
+	<data name="TabShortcuts" xml:space="preserve"><value>Shortcuts</value></data>
+	<data name="ShortcutsIntroduction" xml:space="preserve"><value>Press a button, then the new keys. Delete removes the shortcut, and Escape keeps it. Escape always leaves fullscreen.</value></data>
+	<data name="RestoreShortcuts" xml:space="preserve"><value>Restore default shortcuts</value></data>
+	<data name="ShortcutNone" xml:space="preserve"><value>None</value></data>
+	<data name="ShortcutPress" xml:space="preserve"><value>Press keys</value></data>
+	<data name="ShortcutPrompt" xml:space="preserve"><value>Press the new keys for: {0}.</value></data>
+	<data name="ShortcutRemoved" xml:space="preserve"><value>{0}: no shortcut.</value></data>
+	<data name="ShortcutChanged" xml:space="preserve"><value>{0}: {1}.</value></data>
+	<data name="ShortcutTaken" xml:space="preserve"><value>No longer has a shortcut: {0}.</value></data>
+	<data name="ShortcutsRestored" xml:space="preserve"><value>Default shortcuts restored.</value></data>
+	<data name="Action_PlayPause" xml:space="preserve"><value>Play or pause</value></data>
+	<data name="Action_Back" xml:space="preserve"><value>Back 10 seconds</value></data>
+	<data name="Action_Forward" xml:space="preserve"><value>Forward 10 seconds</value></data>
+	<data name="Action_BackMinute" xml:space="preserve"><value>Back 1 minute</value></data>
+	<data name="Action_ForwardMinute" xml:space="preserve"><value>Forward 1 minute</value></data>
+	<data name="Action_Fullscreen" xml:space="preserve"><value>Fullscreen</value></data>
+	<data name="Action_MovieLouder" xml:space="preserve"><value>Movie louder</value></data>
+	<data name="Action_MovieQuieter" xml:space="preserve"><value>Movie quieter</value></data>
+	<data name="Action_NarrationLouder" xml:space="preserve"><value>Narration louder</value></data>
+	<data name="Action_NarrationQuieter" xml:space="preserve"><value>Narration quieter</value></data>
+	<data name="Action_Narration" xml:space="preserve"><value>Narration on or off</value></data>
+	<data name="Action_ShowSubtitles" xml:space="preserve"><value>Show or hide subtitles</value></data>
+	<data name="Action_NextSubtitles" xml:space="preserve"><value>Next subtitles</value></data>
+	<data name="Action_NextAudio" xml:space="preserve"><value>Next audio track</value></data>
+	<data name="Action_Slower" xml:space="preserve"><value>Movie slower</value></data>
+	<data name="Action_Faster" xml:space="preserve"><value>Movie faster</value></data>
+	<data name="Action_SubtitlesEarlier" xml:space="preserve"><value>Subtitles and narration earlier</value></data>
+	<data name="Action_SubtitlesLater" xml:space="preserve"><value>Subtitles and narration later</value></data>
+	<data name="Action_AudioEarlier" xml:space="preserve"><value>Movie sound earlier</value></data>
+	<data name="Action_AudioLater" xml:space="preserve"><value>Movie sound later</value></data>
+	<data name="Action_OpenMovie" xml:space="preserve"><value>Open a movie</value></data>
+	<data name="Action_OpenSubtitles" xml:space="preserve"><value>Load subtitles</value></data>
+	<data name="Action_Settings" xml:space="preserve"><value>Settings</value></data>
+	<data name="Key_Space" xml:space="preserve"><value>Space</value></data>
+	<data name="Key_Left" xml:space="preserve"><value>Left</value></data>
+	<data name="Key_Right" xml:space="preserve"><value>Right</value></data>
+	<data name="Key_Up" xml:space="preserve"><value>Up</value></data>
+	<data name="Key_Down" xml:space="preserve"><value>Down</value></data>
+	<data name="Key_Comma" xml:space="preserve"><value>Comma</value></data>
+	<data name="Key_Period" xml:space="preserve"><value>Period</value></data>
+	<data name="Key_Plus" xml:space="preserve"><value>Plus</value></data>
+	<data name="Key_Minus" xml:space="preserve"><value>Minus</value></data>
+	<data name="Key_PageUp" xml:space="preserve"><value>Page Up</value></data>
+	<data name="Key_PageDown" xml:space="preserve"><value>Page Down</value></data>
+	<data name="Key_NumPad" xml:space="preserve"><value>{0} on the number pad</value></data>
+
+	<!-- Settings: history and storage -->
+	<data name="TabStorage" xml:space="preserve"><value>History and storage</value></data>
+	<data name="CacheLimit" xml:space="preserve"><value>Keep at most this much narration</value></data>
+	<data name="CacheSize" xml:space="preserve"><value>Stored narration uses {0} MB.</value></data>
+	<data name="ClearCache" xml:space="preserve"><value>Delete stored narration</value></data>
+	<data name="ClearHistory" xml:space="preserve"><value>Forget all movies</value></data>
+	<data name="ClearEverything" xml:space="preserve"><value>Clear everything</value></data>
+	<data name="DataFolder" xml:space="preserve"><value>Everything is stored on this computer in {0}</value></data>
+	<data name="Movies" xml:space="preserve"><value>Movies</value></data>
+	<data name="Forget" xml:space="preserve"><value>Forget</value></data>
+	<data name="ForgetMovie" xml:space="preserve"><value>Forget {0}</value></data>
+	<data name="MovieProgress" xml:space="preserve"><value>{0} of {1}</value></data>
+	<data name="ConfirmClearHistory" xml:space="preserve"><value>Forget all movies, their positions and their settings?</value></data>
+	<data name="ConfirmClearEverything" xml:space="preserve"><value>Forget all movies, delete stored narration and reset all settings? Downloaded voices and the interface language are kept.</value></data>
+
+	<!-- Dialogs and errors -->
+	<data name="Yes" xml:space="preserve"><value>Yes</value></data>
+	<data name="No" xml:space="preserve"><value>No</value></data>
+	<data name="Ok" xml:space="preserve"><value>OK</value></data>
+	<data name="SomethingWrong" xml:space="preserve"><value>Something went wrong: {0}</value></data>
+	<data name="ErrorFileMissing" xml:space="preserve"><value>the file does not exist.</value></data>
+	<data name="ErrorNotMovie" xml:space="preserve"><value>this file could not be read as a movie.</value></data>
+	<data name="ErrorNoSubtitles" xml:space="preserve"><value>no subtitles were found in it.</value></data>
+	<data name="ErrorDamaged" xml:space="preserve"><value>the file is damaged or has an unsupported format.</value></data>
+	<data name="ErrorAccess" xml:space="preserve"><value>Windows does not allow access to the file or folder.</value></data>
+	<data name="ErrorInUse" xml:space="preserve"><value>the file is being used by another program.</value></data>
+	<data name="ErrorDiskFull" xml:space="preserve"><value>the disk is full.</value></data>
+	<data name="ErrorFile" xml:space="preserve"><value>a file could not be read or written.</value></data>
+	<data name="ErrorStorage" xml:space="preserve"><value>the history file could not be used.</value></data>
+	<data name="ErrorInternet" xml:space="preserve"><value>check the internet connection and try again.</value></data>
+	<data name="ErrorServer" xml:space="preserve"><value>the server did not provide the file ({0}).</value></data>
+	<data name="ErrorStalled" xml:space="preserve"><value>the connection stopped responding.</value></data>
+	<data name="ErrorDownload" xml:space="preserve"><value>the downloaded file is damaged.</value></data>
+	<data name="ErrorUnexpected" xml:space="preserve"><value>unexpected error ({0}).</value></data>
+	<data name="ErrorSoundStopped" xml:space="preserve"><value>the sound device stopped.</value></data>
+	<data name="ErrorPiperMissing" xml:space="preserve"><value>the neural voice software is not installed.</value></data>
+	<data name="ErrorPiperStart" xml:space="preserve"><value>the neural voice software could not be started.</value></data>
+	<data name="ErrorPiperStopped" xml:space="preserve"><value>the neural voice software stopped responding.</value></data>
+	<data name="ErrorPiperFailed" xml:space="preserve"><value>the neural voice software reported an error ({0}).</value></data>
+	<data name="ErrorNoWindowsVoice" xml:space="preserve"><value>no Windows voice is installed for this language ({0}).</value></data>
+	<data name="ErrorWindowsVoiceGone" xml:space="preserve"><value>the selected Windows voice is no longer installed.</value></data>
+</root>

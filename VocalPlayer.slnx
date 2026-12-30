@@ -1,0 +1,11 @@
+<Solution>
+	<Configurations>
+		<Platform Name="x64" />
+	</Configurations>
+	<Folder Name="/src/">
+		<Project Path="src/VocalPlayer/VocalPlayer.csproj" />
+	</Folder>
+	<Folder Name="/tests/">
+		<Project Path="tests/VocalPlayer.Tests/VocalPlayer.Tests.csproj" />
+	</Folder>
+</Solution>

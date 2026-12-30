@@ -1,0 +1,173 @@
+<Window x:Class="VocalPlayer.SettingsWindow"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:loc="clr-namespace:VocalPlayer.Localization"
+	xmlns:ui="clr-namespace:VocalPlayer.UI"
+	Title="{loc:Loc SettingsTitle}" Width="900" Height="720" MinWidth="520" MinHeight="400" ShowInTaskbar="False" WindowStartupLocation="CenterOwner" Language="{Binding XmlLanguage, Source={x:Static loc:Localizer.Instance}}"
+	Background="{DynamicResource AppBackground}" Foreground="{DynamicResource AppForeground}" FontSize="16">
+	<Window.Resources>
+		<BooleanToVisibilityConverter x:Key="Visible" />
+		<loc:ItemTextConverter x:Key="ItemText" />
+		<Style x:Key="Page" TargetType="ScrollViewer">
+			<Setter Property="VerticalScrollBarVisibility" Value="Auto" />
+			<Setter Property="Padding" Value="20,8,24,20" />
+			<Setter Property="Focusable" Value="False" />
+		</Style>
+		<Style x:Key="Field" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+			<Setter Property="Margin" Value="0,4,0,12" />
+			<Setter Property="HorizontalAlignment" Value="Stretch" />
+			<Setter Property="ItemTemplate">
+				<Setter.Value>
+					<DataTemplate>
+						<TextBlock TextWrapping="Wrap">
+							<TextBlock.Text>
+								<MultiBinding Converter="{StaticResource ItemText}">
+									<Binding />
+									<Binding Path="XmlLanguage" Source="{x:Static loc:Localizer.Instance}" />
+								</MultiBinding>
+							</TextBlock.Text>
+						</TextBlock>
+					</DataTemplate>
+				</Setter.Value>
+			</Setter>
+		</Style>
+		<Style x:Key="Action" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+			<Setter Property="Margin" Value="0,4,8,8" />
+			<Setter Property="HorizontalAlignment" Value="Left" />
+		</Style>
+	</Window.Resources>
+	<TabControl x:Name="Tabs" Margin="8">
+		<TabItem Header="{loc:Loc TabMovie}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<TextBlock Text="{loc:Loc SoundTrack}" Style="{DynamicResource Text}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc SoundTrack}" ItemsSource="{Binding AudioTracks}" SelectedItem="{Binding SelectedAudioTrack}" IsEnabled="{Binding HasMovie}" />
+					<TextBlock Text="{loc:Loc Subtitles}" Style="{DynamicResource Text}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc Subtitles}" ItemsSource="{Binding SubtitleSourceList}" SelectedItem="{Binding SelectedSubtitles}" IsEnabled="{Binding HasMovie}" />
+					<Button Style="{StaticResource Action}" Content="{loc:Loc LoadSubtitleFile}" Command="{Binding OpenSubtitlesCommand}" />
+					<TextBlock Text="{loc:Loc Encoding}" Style="{DynamicResource Text}" Margin="0,8,0,0" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc EncodingName}" ItemsSource="{Binding Encodings}" SelectedValuePath="Value" SelectedValue="{Binding SubtitleEncoding}" />
+					<TextBlock Text="{loc:Loc Timing}" Style="{DynamicResource Heading}" />
+					<ui:NumberSetting Label="{loc:Loc SubtitleOffset}" Unit="{loc:Loc Seconds}" Minimum="-600" Maximum="600" Step="0.1" Value="{Binding SubtitleOffset}" />
+					<ui:NumberSetting Label="{loc:Loc AudioOffset}" Unit="{loc:Loc Seconds}" Minimum="-3" Maximum="3" Step="0.05" Value="{Binding AudioOffset}" />
+					<ui:NumberSetting Label="{loc:Loc MovieSpeed}" Unit="%" Minimum="50" Maximum="200" Step="5" Value="{Binding PlaybackSpeed}" />
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem Header="{loc:Loc TabNarration}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<CheckBox Content="{loc:Loc ReadAloud}" IsChecked="{Binding Narrate}" />
+					<TextBlock Text="{loc:Loc Voice}" Style="{DynamicResource Text}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc Voice}" ItemsSource="{Binding InstalledVoices}" SelectedItem="{Binding SelectedVoice}" />
+					<Button Style="{StaticResource Action}" Content="{loc:Loc ListenToVoice}" Command="{Binding PreviewCommand}" />
+					<ui:NumberSetting Label="{loc:Loc SpeakingSpeed}" Unit="%" Minimum="70" Maximum="200" Step="5" Value="{Binding SpeechSpeed}" />
+					<TextBlock Text="{loc:Loc WhenItDoesNotFit}" Style="{DynamicResource Heading}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc WhenItDoesNotFit}" ItemsSource="{Binding SyncModes}" SelectedItem="{Binding SelectedSyncMode}" />
+					<TextBlock Text="{Binding SyncHint}" Style="{DynamicResource Hint}" />
+					<ui:NumberSetting Label="{loc:Loc MaximumSpeed}" Unit="%" Minimum="100" Maximum="200" Step="5" Value="{Binding MaximumSpeed}" Visibility="{Binding IsAdaptive, Converter={StaticResource Visible}}" />
+					<TextBlock Text="{loc:Loc PreparingInAdvance}" Style="{DynamicResource Heading}" />
+					<ui:NumberSetting Label="{loc:Loc InitialBuffer}" Unit="{loc:Loc Seconds}" Minimum="0" Maximum="300" Step="10" Value="{Binding InitialBuffer}" />
+					<ui:NumberSetting Label="{loc:Loc Lookahead}" Unit="{loc:Loc Seconds}" Minimum="30" Maximum="300" Step="10" Value="{Binding Lookahead}" />
+					<TextBlock Text="{Binding Details, Mode=OneWay}" Style="{DynamicResource Hint}" Margin="0,16,0,0" />
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem Header="{loc:Loc TabSound}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<ui:NumberSetting Label="{loc:Loc MovieVolume}" Unit="%" Minimum="0" Maximum="100" Step="5" Value="{Binding MovieVolume}" />
+					<ui:NumberSetting Label="{loc:Loc NarrationVolume}" Unit="%" Minimum="0" Maximum="200" Step="5" Value="{Binding NarrationVolume}" />
+					<TextBlock Text="{loc:Loc LowerMovie}" Style="{DynamicResource Heading}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc LowerMovie}" ItemsSource="{Binding DuckingModes}" SelectedItem="{Binding SelectedDuckingMode}" />
+					<TextBlock Text="{Binding DuckingHint}" Style="{DynamicResource Hint}" />
+					<ui:NumberSetting Label="{loc:Loc DuckingStrength}" Unit="%" Minimum="0" Maximum="100" Step="5" Value="{Binding DuckingStrength}" />
+					<ui:NumberSetting Label="{loc:Loc RestoreDelay}" Unit="ms" Minimum="0" Maximum="3000" Step="100" Value="{Binding RestoreDelay}" />
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem Header="{loc:Loc TabVoices}">
+			<ScrollViewer Style="{StaticResource Page}" DataContext="{Binding VoiceManager}">
+				<StackPanel>
+					<TextBlock Style="{DynamicResource Hint}" Text="{loc:Loc VoicesIntroduction}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc VoiceLanguage}" ItemsSource="{Binding Languages}" SelectedItem="{Binding Language}" />
+					<TextBlock x:Name="VoiceMessage" Text="{Binding Message}" Style="{DynamicResource Text}" AutomationProperties.LiveSetting="Polite" />
+					<ItemsControl ItemsSource="{Binding Items}" Focusable="False" Margin="0,8,0,0">
+						<ItemsControl.ItemTemplate>
+							<DataTemplate>
+								<Border Background="{DynamicResource AppPanel}" CornerRadius="8" Padding="16,10" Margin="0,0,0,8">
+									<ui:SideBySide>
+										<StackPanel>
+											<TextBlock Text="{Binding Name}" Style="{DynamicResource Text}" FontSize="18" />
+											<TextBlock Text="{Binding Details}" Style="{DynamicResource Hint}" />
+											<TextBlock Text="{Binding State}" Style="{DynamicResource Text}" Foreground="{DynamicResource AppAccent}" />
+										</StackPanel>
+										<StackPanel Orientation="Horizontal">
+											<Button Content="{loc:Loc Download}" AutomationProperties.Name="{Binding DownloadName}" Visibility="{Binding CanDownload, Converter={StaticResource Visible}}" CommandParameter="{Binding}"
+												Command="{Binding DataContext.VoiceManager.DownloadCommand, RelativeSource={RelativeSource AncestorType=Window}}" />
+											<Button Content="{loc:Loc Cancel}" Visibility="{Binding IsDownloading, Converter={StaticResource Visible}}"
+												Command="{Binding DataContext.VoiceManager.CancelCommand, RelativeSource={RelativeSource AncestorType=Window}}" />
+											<Button Content="{loc:Loc Remove}" AutomationProperties.Name="{Binding RemoveName}" Visibility="{Binding CanRemove, Converter={StaticResource Visible}}" CommandParameter="{Binding}"
+												Command="{Binding DataContext.VoiceManager.RemoveCommand, RelativeSource={RelativeSource AncestorType=Window}}" />
+										</StackPanel>
+									</ui:SideBySide>
+								</Border>
+							</DataTemplate>
+						</ItemsControl.ItemTemplate>
+					</ItemsControl>
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem Header="{loc:Loc TabInterface}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<TextBlock Text="{loc:Loc InterfaceLanguage}" Style="{DynamicResource Text}" />
+					<ComboBox Style="{StaticResource Field}" AutomationProperties.Name="{loc:Loc InterfaceLanguage}" ItemsSource="{Binding InterfaceLanguages}" SelectedValuePath="Code" SelectedValue="{Binding InterfaceLanguage}" />
+					<ui:NumberSetting Label="{loc:Loc InterfaceScale}" Unit="%" Minimum="100" Maximum="250" Step="10" Value="{Binding InterfaceScale}" />
+					<CheckBox Content="{loc:Loc ShowSubtitles}" IsChecked="{Binding ShowSubtitles}" />
+					<ui:NumberSetting Label="{loc:Loc SubtitleSize}" Unit="{loc:Loc Points}" Minimum="20" Maximum="96" Step="2" Value="{Binding SubtitleSize}" />
+					<CheckBox Content="{loc:Loc ResumePlayback}" IsChecked="{Binding ResumePlayback}" />
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem Header="{loc:Loc TabShortcuts}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<TextBlock Style="{DynamicResource Hint}" Text="{loc:Loc ShortcutsIntroduction}" />
+					<TextBlock x:Name="ShortcutMessage" Style="{DynamicResource Text}" AutomationProperties.LiveSetting="Polite" />
+					<StackPanel x:Name="ShortcutList" />
+					<Button Style="{StaticResource Action}" Content="{loc:Loc RestoreShortcuts}" Click="OnResetShortcuts" />
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+		<TabItem x:Name="StorageTab" Header="{loc:Loc TabStorage}">
+			<ScrollViewer Style="{StaticResource Page}">
+				<StackPanel>
+					<ui:NumberSetting Label="{loc:Loc CacheLimit}" Unit="MB" Minimum="100" Maximum="50000" Step="256" Value="{Binding CacheLimit}" />
+					<TextBlock Text="{Binding CacheSizeText}" Style="{DynamicResource Hint}" />
+					<WrapPanel>
+						<Button Style="{StaticResource Action}" Content="{loc:Loc ClearCache}" Command="{Binding ClearCacheCommand}" />
+						<Button Style="{StaticResource Action}" Content="{loc:Loc ClearHistory}" Command="{Binding ClearHistoryCommand}" />
+						<Button Style="{StaticResource Action}" Content="{loc:Loc ClearEverything}" Command="{Binding ClearEverythingCommand}" />
+					</WrapPanel>
+					<TextBlock Text="{Binding DataFolderText}" Style="{DynamicResource Hint}" />
+					<TextBlock Text="{loc:Loc Movies}" Style="{DynamicResource Heading}" />
+					<ItemsControl ItemsSource="{Binding RecentMovies}" Focusable="False">
+						<ItemsControl.ItemTemplate>
+							<DataTemplate>
+								<ui:SideBySide Margin="0,0,0,8">
+									<StackPanel>
+										<TextBlock Text="{Binding Name}" Style="{DynamicResource Text}" />
+										<TextBlock Text="{Binding Details}" Style="{DynamicResource Hint}" />
+									</StackPanel>
+									<Button Content="{loc:Loc Forget}" AutomationProperties.Name="{Binding ForgetName}" CommandParameter="{Binding}"
+										Command="{Binding DataContext.ForgetMovieCommand, RelativeSource={RelativeSource AncestorType=Window}}" />
+								</ui:SideBySide>
+							</DataTemplate>
+						</ItemsControl.ItemTemplate>
+					</ItemsControl>
+				</StackPanel>
+			</ScrollViewer>
+		</TabItem>
+	</TabControl>
+</Window>

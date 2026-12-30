@@ -1,0 +1,25 @@
+<UserControl x:Class="VocalPlayer.UI.NumberSetting" x:Name="Root"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:loc="clr-namespace:VocalPlayer.Localization"
+	xmlns:ui="clr-namespace:VocalPlayer.UI">
+	<ui:SideBySide Margin="0,4">
+		<TextBlock Text="{Binding Label, ElementName=Root}" Style="{DynamicResource Text}" />
+		<StackPanel Orientation="Horizontal">
+			<RepeatButton x:Name="Less" Content="−" Click="OnLess" IsTabStop="False" />
+			<!-- Wrapping turns off the theme's clear button, which would cover the number. -->
+			<TextBox x:Name="Number" TextWrapping="Wrap" Width="96" Margin="6,0" TextAlignment="Right" PreviewKeyDown="OnKeyDown" LostKeyboardFocus="OnCommit">
+				<TextBox.ContextMenu>
+					<!-- WPF's own menu has no Romanian. -->
+					<ContextMenu>
+						<MenuItem Command="Cut" Header="{loc:Loc Cut}" />
+						<MenuItem Command="Copy" Header="{loc:Loc Copy}" />
+						<MenuItem Command="Paste" Header="{loc:Loc Paste}" />
+					</ContextMenu>
+				</TextBox.ContextMenu>
+			</TextBox>
+			<RepeatButton x:Name="More" Content="+" Click="OnMore" IsTabStop="False" />
+			<TextBlock Text="{Binding Unit, ElementName=Root}" Style="{DynamicResource Text}" Width="72" Margin="10,0,0,0" />
+		</StackPanel>
+	</ui:SideBySide>
+</UserControl>

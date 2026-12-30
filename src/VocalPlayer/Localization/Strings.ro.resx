@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+
+	<!-- Main window -->
+	<data name="VideoWindow" xml:space="preserve"><value>Vocal Player – imagine</value></data>
+	<data name="Movie" xml:space="preserve"><value>Film</value></data>
+	<data name="Video" xml:space="preserve"><value>Imagine</value></data>
+	<data name="StartIntroduction" xml:space="preserve"><value>Redă filme și citește subtitrările cu voce tare. Deschideți un film sau trageți-l aici.</value></data>
+	<data name="OpenMovie" xml:space="preserve"><value>Deschideți un film</value></data>
+	<data name="RecentMovies" xml:space="preserve"><value>Filme recente</value></data>
+	<data name="Settings" xml:space="preserve"><value>Setări</value></data>
+	<data name="SettingsTitle" xml:space="preserve"><value>Setări - Vocal Player</value></data>
+
+	<!-- Playback controls -->
+	<data name="Position" xml:space="preserve"><value>Poziția în film</value></data>
+	<data name="Open" xml:space="preserve"><value>Deschidere</value></data>
+	<data name="Back" xml:space="preserve"><value>Înapoi 10 s</value></data>
+	<data name="BackName" xml:space="preserve"><value>Înapoi 10 secunde</value></data>
+	<data name="Forward" xml:space="preserve"><value>Înainte 10 s</value></data>
+	<data name="ForwardName" xml:space="preserve"><value>Înainte 10 secunde</value></data>
+	<data name="Play" xml:space="preserve"><value>Redare</value></data>
+	<data name="Pause" xml:space="preserve"><value>Pauză</value></data>
+	<data name="NarrationOn" xml:space="preserve"><value>Narațiune pornită</value></data>
+	<data name="NarrationOff" xml:space="preserve"><value>Narațiune oprită</value></data>
+	<data name="MovieVolume" xml:space="preserve"><value>Volumul filmului</value></data>
+	<data name="MovieVolumeValue" xml:space="preserve"><value>Volumul filmului {0}%</value></data>
+	<data name="NarrationVolume" xml:space="preserve"><value>Volumul narațiunii</value></data>
+	<data name="NarrationVolumeValue" xml:space="preserve"><value>Volumul narațiunii {0}%</value></data>
+	<data name="Fullscreen" xml:space="preserve"><value>Ecran complet</value></data>
+
+	<!-- Status -->
+	<data name="Playing" xml:space="preserve"><value>Se redă</value></data>
+	<data name="Paused" xml:space="preserve"><value>Pauză</value></data>
+	<data name="PreparingNarration" xml:space="preserve"><value>Se pregătește narațiunea</value></data>
+	<data name="WaitingForNarration" xml:space="preserve"><value>Se așteaptă narațiunea</value></data>
+	<data name="FinishingNarration" xml:space="preserve"><value>Filmul așteaptă să se termine narațiunea</value></data>
+	<data name="OpeningMovie" xml:space="preserve"><value>Se deschide filmul</value></data>
+	<data name="ReadingSubtitles" xml:space="preserve"><value>Se citesc subtitrările</value></data>
+	<data name="SoundDeviceProblem" xml:space="preserve"><value>Dispozitivul de sunet are o problemă. Se încearcă din nou.</value></data>
+	<data name="MovieFailed" xml:space="preserve"><value>Filmul nu a putut fi redat.</value></data>
+	<data name="OpenMovieFirst" xml:space="preserve"><value>Deschideți mai întâi filmul, apoi subtitrările.</value></data>
+	<data name="NoSubtitlesFound" xml:space="preserve"><value>Nu s-au găsit subtitrări pentru acest film. Încărcați un fișier cu subtitrări din Setări sau apăsați Redare pentru a viziona filmul fără narațiune.</value></data>
+	<data name="MovieNotOpened" xml:space="preserve"><value>Filmul nu a putut fi deschis: {0}</value></data>
+	<data name="SubtitlesNotReadable" xml:space="preserve"><value>Aceste subtitrări sunt afișate, dar nu pot fi citite cu voce tare, deoarece sunt imagini sau au un format incompatibil.</value></data>
+	<data name="SubtitlesNotLoaded" xml:space="preserve"><value>Subtitrările nu au putut fi încărcate: {0}</value></data>
+	<data name="LanguageMismatch" xml:space="preserve"><value>Limba subtitrărilor este {0}, dar vocea vorbește în {1}.</value></data>
+	<data name="AnotherLanguage" xml:space="preserve"><value>altă limbă</value></data>
+	<data name="NoVoiceInstalled" xml:space="preserve"><value>Nu este instalată nicio voce. Descărcați una din Setări, secțiunea Voci.</value></data>
+	<data name="VoiceNotPlayed" xml:space="preserve"><value>Vocea nu a putut fi redată: {0}</value></data>
+	<data name="NotSaved" xml:space="preserve"><value>Istoricul sau setările nu au putut fi salvate: {0}</value></data>
+	<data name="SubtitlesShown" xml:space="preserve"><value>Subtitrări afișate</value></data>
+	<data name="SubtitlesHidden" xml:space="preserve"><value>Subtitrări ascunse</value></data>
+	<data name="SubtitleTimingValue" xml:space="preserve"><value>Decalajul subtitrărilor: {0} s</value></data>
+	<data name="SoundTimingValue" xml:space="preserve"><value>Decalajul sunetului: {0} s</value></data>
+	<data name="MovieSpeedValue" xml:space="preserve"><value>Viteza filmului {0}%</value></data>
+	<data name="SoundTrackValue" xml:space="preserve"><value>Sunet: {0}</value></data>
+
+	<!-- Technical details -->
+	<data name="DetailVoice" xml:space="preserve"><value>Voce folosită: {0}</value></data>
+	<data name="DetailNoVoice" xml:space="preserve"><value>niciuna</value></data>
+	<data name="DetailChannels" xml:space="preserve"><value>Sunetul filmului: canale în film: {0}, canale redate: {1}</value></data>
+	<data name="DetailDucking" xml:space="preserve"><value>Reducerea volumului filmului: {0}</value></data>
+	<data name="DetailReadyUntil" xml:space="preserve"><value>Narațiune pregătită până la {0}</value></data>
+	<data name="DetailReadyToEnd" xml:space="preserve"><value>Narațiune pregătită până la final</value></data>
+	<data name="DetailNeuralFailed" xml:space="preserve"><value>Vocea neurală nu este disponibilă: {0}</value></data>
+	<data name="DetailNarrationError" xml:space="preserve"><value>Eroare la narațiune: {0}</value></data>
+	<data name="DetailSoundError" xml:space="preserve"><value>Eroare a dispozitivului de sunet: {0}</value></data>
+
+	<!-- File dialogs -->
+	<data name="LoadSubtitles" xml:space="preserve"><value>Încărcați subtitrări</value></data>
+	<data name="FilterMovies" xml:space="preserve"><value>Filme</value></data>
+	<data name="FilterSubtitles" xml:space="preserve"><value>Subtitrări</value></data>
+	<data name="FilterAllFiles" xml:space="preserve"><value>Toate fișierele</value></data>
+
+	<!-- Settings: this movie -->
+	<data name="TabMovie" xml:space="preserve"><value>Acest film</value></data>
+	<data name="SoundTrack" xml:space="preserve"><value>Pista de sunet</value></data>
+	<data name="Subtitles" xml:space="preserve"><value>Subtitrări</value></data>
+	<data name="LoadSubtitleFile" xml:space="preserve"><value>Încărcați un fișier cu subtitrări</value></data>
+	<data name="Encoding" xml:space="preserve"><value>Codificarea textului, dacă literele apar greșit</value></data>
+	<data name="EncodingName" xml:space="preserve"><value>Codificarea textului din fișierele cu subtitrări</value></data>
+	<data name="Timing" xml:space="preserve"><value>Sincronizare</value></data>
+	<data name="SubtitleOffset" xml:space="preserve"><value>Decalajul subtitrărilor și al narațiunii (plus înseamnă mai târziu)</value></data>
+	<data name="AudioOffset" xml:space="preserve"><value>Decalajul sunetului (plus înseamnă mai târziu)</value></data>
+	<data name="MovieSpeed" xml:space="preserve"><value>Viteza filmului</value></data>
+	<data name="Seconds" xml:space="preserve"><value>secunde</value></data>
+	<data name="Points" xml:space="preserve"><value>puncte</value></data>
+	<data name="NumberLess" xml:space="preserve"><value>{0}: mai puțin</value></data>
+	<data name="NumberMore" xml:space="preserve"><value>{0}: mai mult</value></data>
+	<data name="Cut" xml:space="preserve"><value>Decupare</value></data>
+	<data name="Copy" xml:space="preserve"><value>Copiere</value></data>
+	<data name="Paste" xml:space="preserve"><value>Lipire</value></data>
+	<data name="TrackNumber" xml:space="preserve"><value>Pista {0}</value></data>
+	<data name="ChannelsMono" xml:space="preserve"><value>mono</value></data>
+	<data name="ChannelsStereo" xml:space="preserve"><value>stereo</value></data>
+	<data name="ChannelsOther" xml:space="preserve"><value>{0} canale</value></data>
+	<data name="NoSubtitles" xml:space="preserve"><value>Fără subtitrări</value></data>
+	<data name="TrackInMovie" xml:space="preserve"><value>{0} (în film)</value></data>
+	<data name="TrackDisplayOnly" xml:space="preserve"><value>{0} (în film, doar afișare)</value></data>
+	<data name="Encoding_auto" xml:space="preserve"><value>Automat</value></data>
+	<data name="Encoding_utf-8" xml:space="preserve"><value>Unicode (UTF-8)</value></data>
+	<data name="Encoding_windows-1250" xml:space="preserve"><value>Europa Centrală, română (1250)</value></data>
+	<data name="Encoding_iso-8859-2" xml:space="preserve"><value>Europa Centrală (ISO 8859-2)</value></data>
+	<data name="Encoding_windows-1251" xml:space="preserve"><value>Chirilică (1251)</value></data>
+	<data name="Encoding_koi8-r" xml:space="preserve"><value>Chirilică (KOI8-R)</value></data>
+	<data name="Encoding_windows-1252" xml:space="preserve"><value>Europa Occidentală (1252)</value></data>
+	<data name="Encoding_windows-1253" xml:space="preserve"><value>Greacă (1253)</value></data>
+	<data name="Encoding_windows-1254" xml:space="preserve"><value>Turcă (1254)</value></data>
+	<data name="Encoding_windows-1255" xml:space="preserve"><value>Ebraică (1255)</value></data>
+	<data name="Encoding_windows-1256" xml:space="preserve"><value>Arabă (1256)</value></data>
+	<data name="Encoding_windows-1257" xml:space="preserve"><value>Baltică (1257)</value></data>
+	<data name="Encoding_windows-1258" xml:space="preserve"><value>Vietnameză (1258)</value></data>
+
+	<!-- Settings: narration -->
+	<data name="TabNarration" xml:space="preserve"><value>Narațiune</value></data>
+	<data name="ReadAloud" xml:space="preserve"><value>Citește subtitrările cu voce tare</value></data>
+	<data name="Voice" xml:space="preserve"><value>Voce</value></data>
+	<data name="ListenToVoice" xml:space="preserve"><value>Ascultați această voce</value></data>
+	<data name="SpeakingSpeed" xml:space="preserve"><value>Viteza vorbirii</value></data>
+	<data name="WhenItDoesNotFit" xml:space="preserve"><value>Când narațiunea nu încape între replici</value></data>
+	<data name="MaximumSpeed" xml:space="preserve"><value>Viteza maximă la care se înțelege ușor</value></data>
+	<data name="PreparingInAdvance" xml:space="preserve"><value>Pregătirea narațiunii din timp</value></data>
+	<data name="InitialBuffer" xml:space="preserve"><value>Pregătită înainte de începerea filmului</value></data>
+	<data name="Lookahead" xml:space="preserve"><value>Pregătită în avans în timpul filmului</value></data>
+	<data name="Sync_Adaptive" xml:space="preserve"><value>Adaptare automată (recomandat)</value></data>
+	<data name="SyncHint_Adaptive" xml:space="preserve"><value>Vorbește puțin mai repede când este nevoie și oprește filmul doar dacă tot nu ajunge timpul.</value></data>
+	<data name="Sync_Accelerate" xml:space="preserve"><value>Vorbire mai rapidă</value></data>
+	<data name="SyncHint_Accelerate" xml:space="preserve"><value>Vorbește oricât de repede este nevoie. Filmul nu se oprește niciodată.</value></data>
+	<data name="Sync_Continue" xml:space="preserve"><value>Narațiunea poate rămâne în urmă</value></data>
+	<data name="SyncHint_Continue" xml:space="preserve"><value>Păstrează ritmul normal. Filmul nu se oprește niciodată, iar replicile următoare pot fi citite cu întârziere.</value></data>
+	<data name="Sync_PauseMovie" xml:space="preserve"><value>Filmul așteaptă</value></data>
+	<data name="SyncHint_PauseMovie" xml:space="preserve"><value>Păstrează ritmul normal. Filmul așteaptă până când fiecare replică este citită complet.</value></data>
+
+	<!-- Settings: sound -->
+	<data name="TabSound" xml:space="preserve"><value>Sunet</value></data>
+	<data name="LowerMovie" xml:space="preserve"><value>Reducerea volumului filmului în timpul narațiunii</value></data>
+	<data name="DuckingStrength" xml:space="preserve"><value>Cât de mult se reduce</value></data>
+	<data name="RestoreDelay" xml:space="preserve"><value>Pauza înainte de revenirea la volumul normal</value></data>
+	<data name="Ducking_Intelligent" xml:space="preserve"><value>Inteligentă (recomandat)</value></data>
+	<data name="DuckingHint_Intelligent" xml:space="preserve"><value>La filmele cu sunet surround, reduce mai ales canalul cu dialoguri. La celelalte, reduce tot sunetul.</value></data>
+	<data name="Ducking_Conventional" xml:space="preserve"><value>Obișnuită</value></data>
+	<data name="DuckingHint_Conventional" xml:space="preserve"><value>Reduce tot sunetul filmului în timpul narațiunii.</value></data>
+	<data name="Ducking_Off" xml:space="preserve"><value>Dezactivată</value></data>
+	<data name="DuckingHint_Off" xml:space="preserve"><value>Volumul filmului rămâne neschimbat.</value></data>
+
+	<!-- Settings: voices -->
+	<data name="TabVoices" xml:space="preserve"><value>Voci</value></data>
+	<data name="VoicesIntroduction" xml:space="preserve"><value>Vocile neurale se descarcă o singură dată și apoi funcționează fără internet. Vocal Player nu folosește internetul pentru nimic altceva.</value></data>
+	<data name="VoiceLanguage" xml:space="preserve"><value>Limba vocii</value></data>
+	<data name="Download" xml:space="preserve"><value>Descărcare</value></data>
+	<data name="DownloadVoice" xml:space="preserve"><value>Descărcare {0}</value></data>
+	<data name="Cancel" xml:space="preserve"><value>Anulare</value></data>
+	<data name="Remove" xml:space="preserve"><value>Eliminare</value></data>
+	<data name="RemoveVoice" xml:space="preserve"><value>Eliminare {0}</value></data>
+	<data name="VoiceInstalled" xml:space="preserve"><value>Instalată</value></data>
+	<data name="VoiceDownloading" xml:space="preserve"><value>Se descarcă</value></data>
+	<data name="VoiceDownloadingPercent" xml:space="preserve"><value>Se descarcă, {0}%</value></data>
+	<data name="VoiceDownloadStarted" xml:space="preserve"><value>Se descarcă {0}</value></data>
+	<data name="VoiceReady" xml:space="preserve"><value>{0}: vocea a fost instalată. O puteți alege în secțiunea Narațiune.</value></data>
+	<data name="VoiceDownloadCancelled" xml:space="preserve"><value>Descărcarea a fost anulată.</value></data>
+	<data name="VoiceDownloadFailed" xml:space="preserve"><value>Vocea nu a putut fi descărcată: {0}</value></data>
+	<data name="VoiceRemoved" xml:space="preserve"><value>{0}: vocea a fost eliminată.</value></data>
+	<data name="VoiceRemoveFailed" xml:space="preserve"><value>Vocea nu a putut fi eliminată: {0}</value></data>
+	<data name="VoiceDetails" xml:space="preserve"><value>{0} MB. Licență: {1}. Sursă: {2}</value></data>
+	<data name="LicenseWithBase" xml:space="preserve"><value>{0}, vocea de bază {1}</value></data>
+	<data name="LicensePublicDomain" xml:space="preserve"><value>Domeniu public</value></data>
+	<data name="VoiceNeural" xml:space="preserve"><value>{0} (neurală)</value></data>
+	<data name="Quality_high" xml:space="preserve"><value>calitate înaltă</value></data>
+	<data name="Quality_low" xml:space="preserve"><value>calitate scăzută</value></data>
+	<data name="Quality_x_low" xml:space="preserve"><value>calitate foarte scăzută</value></data>
+
+	<!-- Settings: interface -->
+	<data name="TabInterface" xml:space="preserve"><value>Interfață</value></data>
+	<data name="InterfaceLanguage" xml:space="preserve"><value>Limba interfeței</value></data>
+	<data name="InterfaceScale" xml:space="preserve"><value>Mărimea butoanelor și a textului</value></data>
+	<data name="ShowSubtitles" xml:space="preserve"><value>Afișează subtitrările pe film</value></data>
+	<data name="SubtitleSize" xml:space="preserve"><value>Mărimea subtitrărilor</value></data>
+	<data name="ResumePlayback" xml:space="preserve"><value>Continuă filmele de unde au fost oprite</value></data>
+
+	<!-- Settings: shortcuts -->
+	<data name="TabShortcuts" xml:space="preserve"><value>Taste rapide</value></data>
+	<data name="ShortcutsIntroduction" xml:space="preserve"><value>Apăsați un buton, apoi tastele noi. Delete elimină combinația, iar Escape o păstrează. Tasta Escape închide întotdeauna ecranul complet.</value></data>
+	<data name="RestoreShortcuts" xml:space="preserve"><value>Restabiliți tastele rapide inițiale</value></data>
+	<data name="ShortcutNone" xml:space="preserve"><value>Niciuna</value></data>
+	<data name="ShortcutPress" xml:space="preserve"><value>Apăsați tastele</value></data>
+	<data name="ShortcutPrompt" xml:space="preserve"><value>Apăsați tastele noi pentru: {0}.</value></data>
+	<data name="ShortcutRemoved" xml:space="preserve"><value>{0}: fără tastă rapidă.</value></data>
+	<data name="ShortcutChanged" xml:space="preserve"><value>{0}: {1}.</value></data>
+	<data name="ShortcutTaken" xml:space="preserve"><value>Nu mai are tastă rapidă: {0}.</value></data>
+	<data name="ShortcutsRestored" xml:space="preserve"><value>Tastele rapide inițiale au fost restabilite.</value></data>
+	<data name="Action_PlayPause" xml:space="preserve"><value>Redare sau pauză</value></data>
+	<data name="Action_Back" xml:space="preserve"><value>Înapoi 10 secunde</value></data>
+	<data name="Action_Forward" xml:space="preserve"><value>Înainte 10 secunde</value></data>
+	<data name="Action_BackMinute" xml:space="preserve"><value>Înapoi 1 minut</value></data>
+	<data name="Action_ForwardMinute" xml:space="preserve"><value>Înainte 1 minut</value></data>
+	<data name="Action_Fullscreen" xml:space="preserve"><value>Ecran complet</value></data>
+	<data name="Action_MovieLouder" xml:space="preserve"><value>Filmul mai tare</value></data>
+	<data name="Action_MovieQuieter" xml:space="preserve"><value>Filmul mai încet</value></data>
+	<data name="Action_NarrationLouder" xml:space="preserve"><value>Narațiunea mai tare</value></data>
+	<data name="Action_NarrationQuieter" xml:space="preserve"><value>Narațiunea mai încet</value></data>
+	<data name="Action_Narration" xml:space="preserve"><value>Pornește sau oprește narațiunea</value></data>
+	<data name="Action_ShowSubtitles" xml:space="preserve"><value>Afișează sau ascunde subtitrările</value></data>
+	<data name="Action_NextSubtitles" xml:space="preserve"><value>Următoarele subtitrări</value></data>
+	<data name="Action_NextAudio" xml:space="preserve"><value>Următoarea pistă de sunet</value></data>
+	<data name="Action_Slower" xml:space="preserve"><value>Viteză mai mică a filmului</value></data>
+	<data name="Action_Faster" xml:space="preserve"><value>Viteză mai mare a filmului</value></data>
+	<data name="Action_SubtitlesEarlier" xml:space="preserve"><value>Subtitrările și narațiunea mai devreme</value></data>
+	<data name="Action_SubtitlesLater" xml:space="preserve"><value>Subtitrările și narațiunea mai târziu</value></data>
+	<data name="Action_AudioEarlier" xml:space="preserve"><value>Sunetul filmului mai devreme</value></data>
+	<data name="Action_AudioLater" xml:space="preserve"><value>Sunetul filmului mai târziu</value></data>
+	<data name="Action_OpenMovie" xml:space="preserve"><value>Deschide un film</value></data>
+	<data name="Action_OpenSubtitles" xml:space="preserve"><value>Încarcă subtitrări</value></data>
+	<data name="Action_Settings" xml:space="preserve"><value>Setări</value></data>
+	<data name="Key_Space" xml:space="preserve"><value>Spațiu</value></data>
+	<data name="Key_Left" xml:space="preserve"><value>Săgeată stânga</value></data>
+	<data name="Key_Right" xml:space="preserve"><value>Săgeată dreapta</value></data>
+	<data name="Key_Up" xml:space="preserve"><value>Săgeată sus</value></data>
+	<data name="Key_Down" xml:space="preserve"><value>Săgeată jos</value></data>
+	<data name="Key_Comma" xml:space="preserve"><value>Virgulă</value></data>
+	<data name="Key_Period" xml:space="preserve"><value>Punct</value></data>
+	<data name="Key_Plus" xml:space="preserve"><value>Plus</value></data>
+	<data name="Key_Minus" xml:space="preserve"><value>Minus</value></data>
+	<data name="Key_PageUp" xml:space="preserve"><value>Page Up</value></data>
+	<data name="Key_PageDown" xml:space="preserve"><value>Page Down</value></data>
+	<data name="Key_NumPad" xml:space="preserve"><value>{0} (tastele numerice)</value></data>
+
+	<!-- Settings: history and storage -->
+	<data name="TabStorage" xml:space="preserve"><value>Istoric și stocare</value></data>
+	<data name="CacheLimit" xml:space="preserve"><value>Spațiul maxim pentru narațiunea salvată</value></data>
+	<data name="CacheSize" xml:space="preserve"><value>Narațiunea salvată ocupă {0} MB.</value></data>
+	<data name="ClearCache" xml:space="preserve"><value>Ștergeți narațiunea salvată</value></data>
+	<data name="ClearHistory" xml:space="preserve"><value>Ștergeți istoricul filmelor</value></data>
+	<data name="ClearEverything" xml:space="preserve"><value>Ștergeți tot</value></data>
+	<data name="DataFolder" xml:space="preserve"><value>Totul este salvat pe acest computer, în {0}</value></data>
+	<data name="Movies" xml:space="preserve"><value>Filme</value></data>
+	<data name="Forget" xml:space="preserve"><value>Ștergere</value></data>
+	<data name="ForgetMovie" xml:space="preserve"><value>Ștergere din istoric: {0}</value></data>
+	<data name="MovieProgress" xml:space="preserve"><value>{0} din {1}</value></data>
+	<data name="ConfirmClearHistory" xml:space="preserve"><value>Ștergeți istoricul tuturor filmelor, împreună cu pozițiile și setările lor?</value></data>
+	<data name="ConfirmClearEverything" xml:space="preserve"><value>Ștergeți istoricul filmelor și narațiunea salvată și reveniți la setările inițiale? Vocile descărcate și limba interfeței se păstrează.</value></data>
+
+	<!-- Dialogs and errors -->
+	<data name="Yes" xml:space="preserve"><value>Da</value></data>
+	<data name="No" xml:space="preserve"><value>Nu</value></data>
+	<data name="Ok" xml:space="preserve"><value>OK</value></data>
+	<data name="SomethingWrong" xml:space="preserve"><value>A apărut o problemă: {0}</value></data>
+	<data name="ErrorFileMissing" xml:space="preserve"><value>fișierul nu există.</value></data>
+	<data name="ErrorNotMovie" xml:space="preserve"><value>acest fișier nu a putut fi citit ca film.</value></data>
+	<data name="ErrorNoSubtitles" xml:space="preserve"><value>nu s-a găsit nicio subtitrare.</value></data>
+	<data name="ErrorDamaged" xml:space="preserve"><value>fișierul este deteriorat sau are un format incompatibil.</value></data>
+	<data name="ErrorAccess" xml:space="preserve"><value>Windows nu permite accesul la fișier sau la dosar.</value></data>
+	<data name="ErrorInUse" xml:space="preserve"><value>fișierul este folosit de alt program.</value></data>
+	<data name="ErrorDiskFull" xml:space="preserve"><value>discul este plin.</value></data>
+	<data name="ErrorFile" xml:space="preserve"><value>un fișier nu a putut fi citit sau scris.</value></data>
+	<data name="ErrorStorage" xml:space="preserve"><value>fișierul cu istoricul nu a putut fi folosit.</value></data>
+	<data name="ErrorInternet" xml:space="preserve"><value>verificați conexiunea la internet și încercați din nou.</value></data>
+	<data name="ErrorServer" xml:space="preserve"><value>serverul nu a furnizat fișierul ({0}).</value></data>
+	<data name="ErrorStalled" xml:space="preserve"><value>conexiunea nu mai răspunde.</value></data>
+	<data name="ErrorDownload" xml:space="preserve"><value>fișierul descărcat este deteriorat.</value></data>
+	<data name="ErrorUnexpected" xml:space="preserve"><value>eroare neașteptată ({0}).</value></data>
+	<data name="ErrorSoundStopped" xml:space="preserve"><value>dispozitivul de sunet s-a oprit.</value></data>
+	<data name="ErrorPiperMissing" xml:space="preserve"><value>programul pentru voci neurale nu este instalat.</value></data>
+	<data name="ErrorPiperStart" xml:space="preserve"><value>programul pentru voci neurale nu a putut fi pornit.</value></data>
+	<data name="ErrorPiperStopped" xml:space="preserve"><value>programul pentru voci neurale nu mai răspunde.</value></data>
+	<data name="ErrorPiperFailed" xml:space="preserve"><value>programul pentru voci neurale a semnalat o eroare ({0}).</value></data>
+	<data name="ErrorNoWindowsVoice" xml:space="preserve"><value>nu este instalată nicio voce Windows pentru această limbă ({0}).</value></data>
+	<data name="ErrorWindowsVoiceGone" xml:space="preserve"><value>vocea Windows aleasă nu mai este instalată.</value></data>
+</root>

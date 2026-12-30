@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<UseWPF>true</UseWPF>
+		<NeutralLanguage>en</NeutralLanguage>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+		<VlcWindowsX64Enabled>true</VlcWindowsX64Enabled>
+		<VlcWindowsX86Enabled>false</VlcWindowsX86Enabled>
+		<VlcWindowsArm64Enabled>false</VlcWindowsArm64Enabled>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="LibVLCSharp" Version="3.10.2" />
+		<PackageReference Include="LibVLCSharp.WPF" Version="3.10.2" />
+		<PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+		<PackageReference Include="NAudio.Wasapi" Version="3.4.0" />
+		<PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
+	</ItemGroup>
+	<ItemGroup>
+		<!-- Playback only: drop the GPL x264 encoder and plugins for streaming, muxing and visualisation. -->
+		<VlcWindowsX64ExcludeFiles Include="plugins\codec\libx26%2A" />
+		<VlcWindowsX64ExcludeFiles Include="plugins\access_output\%2A%2A" />
+		<VlcWindowsX64ExcludeFiles Include="plugins\mux\%2A%2A" />
+		<VlcWindowsX64ExcludeFiles Include="plugins\services_discovery\%2A%2A" />
+		<VlcWindowsX64ExcludeFiles Include="plugins\stream_out\%2A%2A" />
+		<VlcWindowsX64ExcludeFiles Include="plugins\visualization\%2A%2A" />
+		<VlcWindowsX64ExcludeFiles Include="lua\%2A%2A" />
+	</ItemGroup>
+	<ItemGroup>
+		<!-- The theme's translucent backdrop would shine through the black bars beside the video. -->
+		<RuntimeHostConfigurationOption Include="Switch.System.Windows.Appearance.DisableFluentThemeWindowBackdrop" Value="true" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Update="Speech\piper_worker.py" CopyToOutputDirectory="PreserveNewest" />
+		<EmbeddedResource Include="Speech\voices.json" LogicalName="voices.json" />
+		<InternalsVisibleTo Include="VocalPlayer.Tests" />
+	</ItemGroup>
+</Project>
